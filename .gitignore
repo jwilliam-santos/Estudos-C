@@ -1,0 +1,20 @@
+# Compilação e Executáveis do C
+*.exe
+*.o
+*.obj
+*.out
+
+# Pastas de Build do CLion / CMake
+cmake-build-debug/
+cmake-build-release/
+.cmake/
+
+# Configurações locais da IDE (CLion)
+.idea/
+*.iws
+*.iml
+
+# Arquivos do sistema e logs
+.DS_Store
+Thumbs.db
+*.log
