@@ -13,6 +13,7 @@ cmake-build-release/
 .idea/
 *.iws
 *.iml
+.vscode
 
 # Arquivos do sistema e logs
 .DS_Store
